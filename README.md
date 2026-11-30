@@ -10,14 +10,10 @@ A lightweight, single-binary Rust relay that lets browser-based Minecraft client
 
 ## One-Click Cloud Deploy
 
-<p>
-  <a href="https://render.com/deploy?repo=https://github.com/chiikabu/vex"><img src="https://render.com/images/deploy-to-render-button.svg" alt="Deploy to Render" height="36"></a>
-  <a href="https://railway.com/deploy/ThIZvH?referralCode=uJuqce&amp;utm_medium=integration&amp;utm_source=template&amp;utm_campaign=generic"><img src="https://railway.com/button.svg" alt="Deploy on Railway" height="36"></a>
-  <a href="https://app.koyeb.com/deploy?type=docker&amp;name=vex&amp;image=ghcr.io/chiikabu/vex:latest&amp;ports=8080;http;/&amp;env[PORT]=8080&amp;env[TRUST_PROXY]=true&amp;env[ALLOW_ORIGIN]=*"><img src="https://www.koyeb.com/static/images/deploy/button.svg" alt="Deploy to Koyeb" height="36"></a>
-  <a href="https://cloud.digitalocean.com/apps/new?repo=https://github.com/chiikabu/vex/tree/main"><img src="https://www.deploytodo.com/do-btn-blue.svg" alt="Deploy to DigitalOcean" height="36"></a>
-</p>
-
-Cloud deploys pull the prebuilt WebSocket-only image `ghcr.io/chiikabu/vex:latest` with `TRUST_PROXY=true` (`render.yaml`, `railway.toml`, and `.do/deploy.template.yaml` are included).
+[![Deploy to Render](https://img.shields.io/badge/Render-1F2328?style=for-the-badge&logo=render&logoColor=A855F7)](https://render.com/deploy?repo=https://github.com/chiikabu/vex)
+[![Deploy on Railway](https://img.shields.io/badge/Railway-1F2328?style=for-the-badge&logo=railway&logoColor=white)](https://railway.com/deploy/ThIZvH?referralCode=uJuqce&utm_medium=integration&utm_source=template&utm_campaign=generic)
+[![Deploy to Koyeb](https://img.shields.io/badge/Koyeb-1F2328?style=for-the-badge&logo=koyeb&logoColor=12B886)](https://app.koyeb.com/deploy?type=docker&name=vex&image=ghcr.io/chiikabu/vex:latest&ports=8080;http;/&env%5BPORT%5D=8080&env%5BTRUST_PROXY%5D=true&env%5BALLOW_ORIGIN%5D=*)
+[![Deploy to DigitalOcean](https://img.shields.io/badge/DigitalOcean-1F2328?style=for-the-badge&logo=digitalocean&logoColor=0080FF)](https://cloud.digitalocean.com/apps/new?repo=https://github.com/chiikabu/vex/tree/main)
 
 ## Quick Start
 
