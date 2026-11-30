@@ -1,0 +1,8 @@
+<svg width="194" height="40" viewBox="0 0 194 40" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Deploy to Northflank">
+  <rect x="0.5" y="0.5" width="193" height="39" rx="6.5" fill="#0B0F17" stroke="#263042"/>
+  <g transform="translate(14 10)">
+    <path d="M2 18V2H5.6L14.4 13.4V2H18V18H14.5L5.6 6.5V18H2Z" fill="#4CE1B6"/>
+    <path d="M14.4 2H18V7.2L14.4 2Z" fill="#FFFFFF" fill-opacity="0.35"/>
+  </g>
+  <text x="42" y="24.5" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.1">Deploy to Northflank</text>
+</svg>

@@ -1,0 +1,46 @@
+[package]
+name = "vex"
+version = "0.2.0"
+edition = "2021"
+license = "Apache-2.0"
+repository = "https://github.com/chiikabu/vex"
+description = "Multiplexed TCP tunnel + LAN discovery for browser Minecraft clients"
+
+[features]
+default = ["webrtc"]
+webrtc = ["dep:webrtc"]
+
+[dependencies]
+tokio = { version = "1", features = ["rt", "macros", "net", "io-util", "time", "sync", "fs"] }
+tokio-tungstenite = "0.24"
+futures-util = { version = "0.3", default-features = false, features = ["sink"] }
+async-trait = "0.1"
+bytes = "1"
+webrtc = { version = "0.20.4", optional = true }
+sha1 = "0.10"
+sha2 = "0.10"
+p256 = { version = "0.13", features = ["ecdh", "pkcs8", "pem"] }
+aes-gcm = "0.10"
+hkdf = "0.12"
+base64 = "0.22"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rand = "0.8"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls-webpki-roots"] }
+rsa = "0.9"
+url = "2"
+socket2 = { version = "0.5", features = ["all"] }
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+[dev-dependencies]
+tokio-tungstenite = "0.24"
+tokio = { version = "1", features = ["test-util"] }
+
+[profile.release]
+opt-level = 2
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = "symbols"
