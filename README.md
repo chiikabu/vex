@@ -12,7 +12,7 @@ A lightweight, single-binary Rust relay that lets browser-based Minecraft client
 
 <p>
   <a href="https://render.com/deploy?repo=https://github.com/chiikabu/vex"><img src="https://render.com/images/deploy-to-render-button.svg" alt="Deploy to Render" height="36"></a>
-  <a href="https://railway.com/new/github"><img src="https://railway.com/button.svg" alt="Deploy on Railway" height="36"></a>
+  <a href="https://railway.com/deploy/ThIZvH?referralCode=uJuqce&utm_medium=integration&utm_source=template&utm_campaign=generic"><img src="https://railway.com/button.svg" alt="Deploy on Railway" height="36"></a>
   <a href="https://zeabur.com/new"><img src="https://zeabur.com/button.svg" alt="Deploy on Zeabur" height="36"></a>
   <a href="https://app.northflank.com/s/project/create/service"><img src=".github/deploy-northflank.svg" alt="Deploy to Northflank" height="36"></a>
 </p>
