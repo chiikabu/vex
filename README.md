@@ -17,7 +17,7 @@ A lightweight, single-binary Rust relay that lets browser-based Minecraft client
   <a href="https://app.northflank.com/s/project/create/service"><img src=".github/deploy-northflank.svg" alt="Deploy to Northflank" height="36"></a>
 </p>
 
-Cloud deploys run the included WebSocket-only `Dockerfile` with `TRUST_PROXY=true`, `LAN_DISABLE=true`, and `HOST_DISABLE=true` (`render.yaml`, `railway.toml`, and `zeabur.yaml` are included).
+Cloud deploys run the included WebSocket-only `Dockerfile` with `TRUST_PROXY=true` (`render.yaml`, `railway.toml`, and `zeabur.yaml` are included).
 
 ## Quick Start
 

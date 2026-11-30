@@ -10,10 +10,6 @@ services:
     envVars:
       - key: TRUST_PROXY
         value: "true"
-      - key: LAN_DISABLE
-        value: "true"
-      - key: HOST_DISABLE
-        value: "true"
       - key: ALLOW_ORIGIN
         value: "*"
       - key: RELAY_TOKEN

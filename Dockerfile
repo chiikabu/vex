@@ -11,9 +11,7 @@ COPY --from=builder /app/target/release/vex /usr/local/bin/vex
 USER vex
 
 ENV PORT=8080 \
-    TRUST_PROXY=true \
-    LAN_DISABLE=true \
-    HOST_DISABLE=true
+    TRUST_PROXY=true
 
 EXPOSE 8080
 ENTRYPOINT ["/usr/local/bin/vex"]

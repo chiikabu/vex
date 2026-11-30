@@ -29,10 +29,6 @@ spec:
             default: "8080"
           TRUST_PROXY:
             default: "true"
-          LAN_DISABLE:
-            default: "true"
-          HOST_DISABLE:
-            default: "true"
           ALLOW_ORIGIN:
             default: "*"
           RELAY_TOKEN:
