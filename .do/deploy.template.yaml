@@ -1,0 +1,21 @@
+spec:
+  name: vex
+  services:
+    - name: vex
+      image:
+        registry_type: GHCR
+        registry: chiikabu
+        repository: vex
+        tag: latest
+      http_port: 8080
+      instance_count: 1
+      instance_size_slug: basic-xxs
+      health_check:
+        http_path: /health
+      envs:
+        - key: PORT
+          value: "8080"
+        - key: TRUST_PROXY
+          value: "true"
+        - key: ALLOW_ORIGIN
+          value: "*"

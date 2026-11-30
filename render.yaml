@@ -1,13 +1,15 @@
 services:
   - type: web
     name: vex
-    runtime: docker
-    # Once ghcr.io/chiikabu/vex:latest is published and public, you can switch to
-    # `runtime: image` + `image: { url: ghcr.io/chiikabu/vex:latest }` for ~10s deploys.
+    runtime: image
+    image:
+      url: ghcr.io/chiikabu/vex:latest
     plan: free
     autoDeployTrigger: off
     healthCheckPath: /health
     envVars:
+      - key: PORT
+        value: "8080"
       - key: TRUST_PROXY
         value: "true"
       - key: ALLOW_ORIGIN
