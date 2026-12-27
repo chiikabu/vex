@@ -14,5 +14,3 @@ services:
         value: "true"
       - key: ALLOW_ORIGIN
         value: "*"
-      - key: RELAY_TOKEN
-        generateValue: true
